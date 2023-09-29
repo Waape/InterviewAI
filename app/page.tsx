@@ -37,11 +37,11 @@ export default function Home() {
               duration: 0.95,
               ease: [0.165, 0.84, 0.44, 1],
             }}
-            className="block w-[100px] row-start-2 mb-8 md:mb-6"
+            className="block w-[200px] row-start-2 mb-8 md:mb-6"
             xmlns="http://www.w3.org/2000/svg"
             xmlnsXlink="http://www.w3.org/1999/xlink"
-            width="240pt"
-            height="98.999996pt"
+            // width="240pt"
+            // height="98.999996pt"
             viewBox="0 0 240 98.999996"
           >
               <defs>
