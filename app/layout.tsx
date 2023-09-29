@@ -1,5 +1,6 @@
 import "../styles/globals.css";
 import { Metadata } from "next";
+import GoogleAnalytics from "@/components/Analytics";
 
 export const metadata: Metadata = {
   title: "Waape - AI-Powered Technical Interviews",
@@ -19,7 +20,7 @@ export const metadata: Metadata = {
     description:
       "Waape is an AI-powered technical interview platform that helps you practice for your next job interview.",
     images: ["https://interviews.waape.io/opengraph-image"],
-    creator: "@tmeyer_me",
+    creator: "@waape_",
   },
   metadataBase: new URL("https://interviews.waape.io"),
   themeColor: "#FFF",
@@ -34,6 +35,7 @@ export default async function RootLayout({
     <html lang="en">
       <body className="scroll-smooth antialiased [font-feature-settings:'ss01']">
         {children}
+        <GoogleAnalytics ga_id="G-9K4400LNGW" />
       </body>
     </html>
   );
