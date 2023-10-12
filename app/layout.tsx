@@ -1,6 +1,7 @@
 import "../styles/globals.css";
 import { Metadata } from "next";
-import GoogleAnalytics from "@/components/Analytics";
+import GoogleAnalytics from "@/components/GoogleAnalytics";
+import VercelAnalytics from "@/components/VercelAnalytics"
 
 export const metadata: Metadata = {
   title: "Waape - AI-Powered Technical Interviews",
@@ -35,6 +36,7 @@ export default async function RootLayout({
     <html lang="en">
       <body className="scroll-smooth antialiased [font-feature-settings:'ss01']">
         {children}
+        <VercelAnalytics />
         <GoogleAnalytics ga_id="G-9K4400LNGW" />
       </body>
     </html>
